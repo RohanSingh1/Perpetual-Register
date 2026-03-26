@@ -1,0 +1,119 @@
+
+/* Stats bar */
+.pr-stats-bar {
+    display: flex;
+    gap: 16px;
+    margin: 20px 0 24px;
+    flex-wrap: wrap;
+}
+.pr-stat-card {
+    background: #fff;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    padding: 14px 22px;
+    min-width: 160px;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+.pr-stat-label { font-size: 12px; color: #888; text-transform: uppercase; letter-spacing: .04em; }
+.pr-stat-value { font-size: 26px; font-weight: 600; color: #1d2327; }
+
+/* Grid */
+.pr-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 24px;
+    align-items: start;
+}
+@media (max-width: 900px) { .pr-grid { grid-template-columns: 1fr; } }
+
+/* Card */
+.pr-card {
+    background: #fff;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    padding: 24px;
+}
+.pr-card h2 {
+    margin: 0 0 8px;
+    font-size: 16px;
+    font-weight: 600;
+    color: #1d2327;
+}
+.pr-hint { color: #666; font-size: 13px; margin-bottom: 20px; }
+
+/* Form fields */
+.pr-field { margin-bottom: 20px; }
+.pr-field label {
+    display: block;
+    font-size: 13px;
+    font-weight: 600;
+    color: #444;
+    margin-bottom: 6px;
+}
+.pr-field label .required { color: #d63638; }
+.pr-field input[type="file"] {
+    display: block;
+    font-size: 13px;
+}
+
+/* Radio group */
+.pr-radio-group { display: flex; flex-direction: column; gap: 10px; }
+.pr-radio-label {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    padding: 12px 14px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: border-color .15s;
+}
+.pr-radio-label:hover { border-color: #2271b1; }
+.pr-radio-label input[type="radio"] { margin-top: 3px; flex-shrink: 0; }
+.pr-radio-label strong { display: block; font-size: 13px; color: #1d2327; }
+.pr-radio-label small { display: block; font-size: 12px; color: #888; margin-top: 2px; }
+
+/* Warning */
+.pr-warning {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    background: #fcf0f1;
+    border: 1px solid #f5b8ba;
+    border-radius: 6px;
+    padding: 10px 14px;
+    font-size: 13px;
+    color: #8a1f1f;
+    margin-bottom: 16px;
+}
+.pr-warning .dashicons { color: #d63638; font-size: 18px; width: 18px; height: 18px; }
+
+/* Submit button */
+.pr-submit-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    height: 36px;
+    padding: 0 18px;
+    font-size: 14px;
+}
+.pr-submit-btn .dashicons { font-size: 16px; width: 16px; height: 16px; }
+
+/* Log table */
+.pr-log-table { font-size: 13px; }
+.pr-log-table th { font-size: 12px; }
+
+/* Badges */
+.pr-badge {
+    display: inline-block;
+    padding: 2px 10px;
+    border-radius: 20px;
+    font-size: 11px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: .04em;
+}
+.pr-badge-append  { background: #d1e7dd; color: #0a5c36; }
+.pr-badge-replace { background: #fce8e8; color: #8a1f1f; }

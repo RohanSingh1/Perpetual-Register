@@ -1,0 +1,87 @@
+/* Perpetual Register — Frontend Styles */
+
+.pr-wrap { font-family: inherit; max-width: 900px; }
+
+/* Search */
+.pr-search-wrap { margin-bottom: 20px; }
+.pr-search {
+    width: 100%;
+    max-width: 400px;
+    padding: 9px 14px;
+    font-size: 15px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    outline: none;
+    transition: border-color .2s;
+}
+.pr-search:focus { border-color: #4a90d9; box-shadow: 0 0 0 2px rgba(74,144,217,.15); }
+
+/* A–Z Grid Nav */
+.pr-az-nav {
+    display: grid;
+    grid-template-columns: repeat(9, 1fr);
+    gap: 6px;
+    margin-bottom: 28px;
+}
+.pr-az-link {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 12px 6px;
+    background: #aecfdf;
+    border: none;
+    border-radius: 4px;
+    font-size: 15px;
+    font-weight: 600;
+    color: #1a4a6b;
+    text-decoration: none;
+    transition: background .15s, color .15s;
+    cursor: pointer;
+}
+.pr-az-link:hover  { background: #8bbcd2; color: #0d3550; }
+.pr-az-link.active { background: #c0392b; color: #fff; }
+
+/* Register table area */
+.pr-list-wrap {
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    overflow: hidden;
+}
+
+/* Group header e.g. "AB" */
+.pr-group-header {
+    background: #f5f5f5;
+    border-bottom: 1px solid #ddd;
+    padding: 6px 14px;
+    font-size: 13px;
+    font-weight: 700;
+    color: #c0392b;
+    letter-spacing: .04em;
+}
+
+/* 3-column grid of entries */
+.pr-group-entries {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 0;
+    border-bottom: 1px solid #eee;
+    padding: 10px 14px;
+}
+
+.pr-entry { padding: 4px 6px; }
+.pr-name  { margin: 0; font-size: 13px; font-weight: 400; color: #1a1a1a; line-height: 1.4; }
+.pr-stats { margin: 1px 0 0; font-size: 12px; color: #666; font-style: italic; }
+
+/* No results */
+.pr-no-results { color: #888; font-size: 14px; margin-top: 20px; }
+.pr-empty      { color: #888; font-size: 14px; }
+
+/* Responsive */
+@media (max-width: 640px) {
+    .pr-az-nav { grid-template-columns: repeat(6, 1fr); }
+    .pr-group-entries { grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-width: 400px) {
+    .pr-az-nav { grid-template-columns: repeat(4, 1fr); }
+    .pr-group-entries { grid-template-columns: 1fr; }
+}
